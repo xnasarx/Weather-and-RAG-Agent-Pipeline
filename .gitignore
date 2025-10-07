@@ -1,0 +1,21 @@
+﻿# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# App/tool caches
+.streamlit/
+.cache/
+huggingface/
+
+# Local data
+qdrant_storage/
+
+# Logs (keep folder, ignore contents)
+docs/logs/*
+!docs/logs/.gitkeep
+
+# OS/editor
+.DS_Store
+.vscode/
